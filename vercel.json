@@ -1,0 +1,11 @@
+{
+  "buildCommand": "pnpm install && pnpm --filter @workspace/shreeji-hardware run build",
+  "outputDirectory": "artifacts/shreeji-hardware/dist/public",
+  "installCommand": "pnpm install",
+  "framework": null,
+  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }],
+  "env": {
+    "BASE_PATH": "/",
+    "VERCEL": "1"
+  }
+}

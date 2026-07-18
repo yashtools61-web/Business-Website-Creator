@@ -1,0 +1,478 @@
+Create a premium, modern, fully responsive business website for a local hardware store named "Shreeji Hardware" located near Royal Arcade, Nana Chiloda, Ahmedabad, Gujarat.
+
+IMPORTANT:
+This is a client presentation/demo website.
+Do NOT fabricate reviews, awards, years of experience, statistics, certifications, or product inventory.
+Where business information cannot be verified, use clearly editable placeholder content.
+
+===================================================
+DESIGN STYLE
+===================================================
+
+Create a clean premium hardware & building materials website.
+
+The design should feel:
+
+• Professional
+• Trustworthy
+• Industrial
+• Modern
+• Premium
+• Fast
+• Minimal but image-rich
+
+Use plenty of white space with bold product imagery.
+
+Avoid generic template appearance.
+
+The UI should look similar to modern brands like Asian Paints dealers, Hafele dealers, or premium hardware showrooms.
+
+===================================================
+COLOR PALETTE
+===================================================
+
+Primary:
+#1E3A5F
+
+Secondary:
+#F59E0B
+
+Accent:
+#16A34A
+
+Background:
+#F8FAFC
+
+Cards:
+#FFFFFF
+
+Heading:
+#111827
+
+Paragraph:
+#4B5563
+
+Border:
+#E5E7EB
+
+Primary Button:
+#1E3A5F
+
+Button Hover:
+#16304D
+
+Secondary Button:
+#F59E0B
+
+===================================================
+TYPOGRAPHY
+===================================================
+
+Google Fonts
+
+Heading:
+Poppins
+700
+600
+
+Body:
+Inter
+400
+500
+
+Buttons:
+600
+
+Hero Heading:
+56px desktop
+38px tablet
+30px mobile
+
+Section Heading:
+42px
+
+Paragraph:
+18px
+
+===================================================
+LOGO
+===================================================
+
+Create a placeholder logo.
+
+Logo style:
+Minimal
+
+Icon:
+Hexagon + Hammer + Bolt
+
+Typography:
+Bold Sans Serif
+
+Square favicon included.
+
+===================================================
+WEBSITE PAGES
+===================================================
+
+Home
+
+About
+
+Products
+
+Brands
+
+Gallery
+
+Why Choose Us
+
+FAQ
+
+Contact
+
+===================================================
+HOME PAGE
+===================================================
+
+Announcement Bar
+
+"Quality Hardware & Building Solutions"
+
+Sticky Navigation
+
+Hero Section
+
+Large premium showroom image
+
+Heading:
+
+Your Trusted Hardware Store in Nana Chiloda
+
+Paragraph:
+
+Quality hardware products, fittings, tools, and building essentials for homes, contractors, and businesses.
+
+CTA
+
+Call Now
+
+WhatsApp
+
+Trust Badges
+
+✔ Quality Products
+
+✔ Local Service
+
+✔ Multiple Categories
+
+✔ Customer Support
+
+Product Categories
+
+Use editable cards
+
+Door Hardware
+
+Locks
+
+Kitchen Hardware
+
+Bathroom Fittings
+
+Tools
+
+Fasteners
+
+Plywood Hardware
+
+Cabinet Accessories
+
+Brands Section
+
+Use editable placeholders
+
+Asian Paints
+
+Hettich
+
+Godrej
+
+Ebco
+
+Hafele
+
+and more
+
+About Section
+
+Use editable content only.
+
+Why Choose Us
+
+Competitive Pricing
+
+Trusted Local Store
+
+Wide Product Range
+
+Helpful Staff
+
+Fast Availability
+
+Gallery
+
+Large masonry grid.
+
+Google Reviews
+
+Placeholder until verified.
+
+FAQ
+
+Do you supply bulk orders?
+
+Do you provide contractor pricing?
+
+Do you deliver locally?
+
+Which brands are available?
+
+Final CTA
+
+Need Hardware for Your Next Project?
+
+Call or WhatsApp today.
+
+Footer
+
+Address placeholder
+
+Phone placeholder
+
+Google Maps placeholder
+
+Business Hours placeholder
+
+===================================================
+ANIMATIONS
+===================================================
+
+Smooth scrolling
+
+Fade up sections
+
+Image reveal
+
+Card hover lift
+
+Button ripple
+
+Sticky navbar
+
+Animated counters
+
+Gallery hover zoom
+
+Accordion FAQ
+
+Respect prefers-reduced-motion
+
+===================================================
+MOBILE
+===================================================
+
+Sticky Call Button
+
+Sticky WhatsApp Button
+
+Floating enquiry button
+
+Touch friendly cards
+
+Responsive images
+
+Optimized fonts
+
+Fast loading
+
+Lazy loading
+
+===================================================
+CONTACT FORM
+===================================================
+
+Fields
+
+Name
+
+Phone
+
+Email
+
+Requirement
+
+Submit
+
+Validation
+
+Success state
+
+Error state
+
+===================================================
+LOCAL SEO
+===================================================
+
+Primary Keyword
+
+Hardware Store in Nana Chiloda
+
+Secondary
+
+Hardware Shop Ahmedabad
+
+Door Hardware Dealer
+
+Building Materials Nana Chiloda
+
+Kitchen Hardware
+
+Meta Title
+
+Shreeji Hardware | Hardware Store in Nana Chiloda Ahmedabad
+
+Meta Description
+
+Quality hardware products, fittings, tools and accessories in Nana Chiloda Ahmedabad. Contact us for product enquiries.
+
+Implement:
+
+LocalBusiness Schema
+
+OpenGraph
+
+Twitter Cards
+
+Sitemap
+
+robots.txt
+
+Proper heading hierarchy
+
+Image ALT tags
+
+===================================================
+TECH
+===================================================
+
+React
+
+Next.js
+
+Tailwind CSS
+
+Framer Motion
+
+Reusable Components
+
+Dark mode ready
+
+SEO optimized
+
+Performance optimized
+
+Lighthouse friendly
+
+Accessibility score 95+
+
+===================================================
+IMAGES
+===================================================
+
+Use royalty-free stock images only.
+
+Hero:
+
+Modern hardware showroom
+
+Products:
+
+Door handles
+
+Locks
+
+Cabinet hardware
+
+Power tools
+
+Kitchen accessories
+
+Bathroom fittings
+
+Gallery:
+
+Interior showroom
+
+Shelves
+
+Product displays
+
+Customers
+
+Staff
+
+Never use copyrighted Google Business Profile photos.
+
+===================================================
+PLACEHOLDERS
+===================================================
+
+Every editable business field should be clearly marked:
+
+Business Name
+
+Phone
+
+Email
+
+Address
+
+Google Map
+
+Business Hours
+
+Reviews
+
+Brands
+
+Products
+
+Gallery
+
+===================================================
+FINAL OUTPUT
+===================================================
+
+Generate a complete production-ready responsive website with:
+
+• Premium UI
+• Beautiful animations
+• Editable content
+• Responsive layout
+• Professional sections
+• Clean code
+• Local SEO
+• Modern conversion-focused design
+• WhatsApp integration placeholder
+• Google Maps placeholder
+• Contact form
+• Gallery
+• FAQ
+• Product Categories
+• Reusable components
+• Premium loading animation
+• Hover effects
+• Accessible navigation
+• Client presentation quality.
