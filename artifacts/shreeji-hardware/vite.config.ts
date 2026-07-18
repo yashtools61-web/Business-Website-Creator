@@ -3,7 +3,10 @@ import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
 import { defineConfig } from 'vite';
 
-const isReplitDev = process.env.REPL_ID !== undefined;
+// True only when running inside Replit's dev server — not during Vercel builds.
+// VERCEL=1 is set both in vercel.json env and when testing locally with VERCEL=1.
+const isReplitDev =
+  process.env.REPL_ID !== undefined && process.env.VERCEL !== '1';
 
 // PORT is injected by the Replit workflow for the dev server.
 // During `vite build` (Replit or Vercel) it is not set — that is fine,
@@ -46,7 +49,7 @@ export default defineConfig({
   },
   root: path.resolve(import.meta.dirname),
   build: {
-    outDir: path.resolve(import.meta.dirname, 'dist/public'),
+    outDir: path.resolve(import.meta.dirname, 'dist'),
     emptyOutDir: true,
   },
   server: {
