@@ -3,32 +3,24 @@ import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
 import { defineConfig } from 'vite';
 
+const isReplitDev = process.env.REPL_ID !== undefined;
+
+// PORT is injected by the Replit workflow for the dev server.
+// During `vite build` (Replit or Vercel) it is not set — that is fine,
+// because server.port is only used by `vite dev` / `vite preview`.
 const rawPort = process.env.PORT;
-const isVercelBuild = !rawPort && process.env.VERCEL === '1';
+const port = rawPort ? Number(rawPort) : 3000;
 
-// PORT is required in Replit dev/preview; not needed for Vercel static builds
-const port = rawPort
-  ? Number(rawPort)
-  : isVercelBuild
-    ? 3000
-    : (() => { throw new Error('PORT environment variable is required but was not provided.'); })();
-
-if (rawPort && (Number.isNaN(port) || port <= 0)) {
-  throw new Error(`Invalid PORT value: "${rawPort}"`);
-}
-
-// BASE_PATH defaults to "/" for Vercel static deployments
-const basePath = process.env.BASE_PATH ?? (isVercelBuild ? '/' : (() => {
-  throw new Error('BASE_PATH environment variable is required but was not provided.');
-})());
+// BASE_PATH defaults to "/" — set by Vercel env or Replit artifact config
+const basePath = process.env.BASE_PATH ?? '/';
 
 export default defineConfig({
   base: basePath,
   plugins: [
     react(),
     tailwindcss(),
-    ...(process.env.NODE_ENV !== 'production' &&
-    process.env.REPL_ID !== undefined
+    // Replit-only dev plugins — never loaded on Vercel (REPL_ID is undefined there)
+    ...(isReplitDev
       ? [
           await import('@replit/vite-plugin-runtime-error-modal').then((m) =>
             m.default(),
@@ -47,12 +39,8 @@ export default defineConfig({
   resolve: {
     alias: {
       '@': path.resolve(import.meta.dirname, 'src'),
-      '@assets': path.resolve(
-        import.meta.dirname,
-        '..',
-        '..',
-        'attached_assets',
-      ),
+      // Images live in src/assets — works both locally (Replit) and on Vercel
+      '@assets': path.resolve(import.meta.dirname, 'src', 'assets'),
     },
     dedupe: ['react', 'react-dom'],
   },
@@ -67,7 +55,7 @@ export default defineConfig({
     host: '0.0.0.0',
     allowedHosts: true,
     fs: {
-      strict: true,
+      strict: false,
     },
   },
   preview: {

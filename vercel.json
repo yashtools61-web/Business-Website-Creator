@@ -1,7 +1,7 @@
 {
-  "buildCommand": "pnpm install && pnpm --filter @workspace/shreeji-hardware run build",
+  "buildCommand": "cd artifacts/shreeji-hardware && npm install && npm run build",
   "outputDirectory": "artifacts/shreeji-hardware/dist/public",
-  "installCommand": "pnpm install",
+  "installCommand": "echo skip",
   "framework": null,
   "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }],
   "env": {
